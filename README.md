@@ -1,4 +1,4 @@
-# RealRunner
+# PaceFinder
 
 Apple Watch·NRC 러닝 기록을 가져와 기간별 훈련량을 보고, 기준 기록으로 10km 예상 시간을 계산하는 개인 프로젝트.
 
